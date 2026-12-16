@@ -1,0 +1,142 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Origins and evolution of SAT",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. From specifications to clauses",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Complete procedures for Boolean SAT",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Learning from Boolean conflicts",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Choosing branches by looking ahead",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Stochastic search",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Choosing branches",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Random formulas",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Runtime variability",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Symmetric assignments",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Minimal contradictions and local witnesses",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Worst-case running times",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Parameter-sensitive tractability",
+    "part": "Part I · Theory and algorithms"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Bounded checks for state machines",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Representing plans with SAT",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Reasoning about software arithmetic",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. SAT encodings for mathematical designs",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. A statistical-mechanics view of random SAT",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Optimizing clause satisfaction",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Counting satisfying assignments",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Circuit SAT and manufacturing test generation",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Integer inequalities on Boolean choices",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Quantifiers change the Boolean game",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. Algorithms for quantified Boolean reasoning",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. Using SAT to reason about worlds and concepts",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26. Boolean search with background theories",
+    "part": "Part II · Applications and extensions"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27. Stochastic quantifiers and adaptive choices",
+    "part": "Part II · Applications and extensions"
+  }
+]
